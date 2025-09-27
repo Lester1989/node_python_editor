@@ -1,0 +1,14 @@
+{
+  "name": "node_python_editor",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:client": "yarn workspace client run dev",
+    "dev:server": "uvicorn packages.server.main:app --reload"
+  }
+}
